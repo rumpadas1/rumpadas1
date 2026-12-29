@@ -36,6 +36,6 @@
 ## Education
 
 **Bachelors Degree in Computer Science**  
-University of Calcutta
+University of Calcutta<br>
 **Master of Computer Application**  
 Vidyasagar University
